@@ -1,0 +1,88 @@
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+      xmlns:x="urn:schemas-microsoft-com:office:excel"
+      xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    table { border-collapse: collapse; font-family: "Microsoft YaHei", Arial, sans-serif; font-size: 12pt; }
+    th { background: #dbe8d3; color: #2f4d40; font-weight: 700; }
+    th, td { border: 1px solid #9fb39f; padding: 8px 10px; vertical-align: top; }
+  </style>
+</head>
+<body>
+  <table>
+    <tr>
+      <th>项目编号</th>
+      <th>所属页面</th>
+      <th>材料位置</th>
+      <th>建议图片内容</th>
+      <th>页面说明文字</th>
+      <th>图片文件名/路径</th>
+      <th>备注</th>
+    </tr>
+    <tr>
+      <td>P-03</td>
+      <td>AI辅助内容运营工作流Demo</td>
+      <td>项目封面 / 工作流图</td>
+      <td>AI 内容运营流程图或整理过程截图</td>
+      <td>这张图证明：我把一次内容练习拆成可执行的流程。</td>
+      <td></td>
+      <td>建议打码公开案例账号信息</td>
+    </tr>
+    <tr>
+      <td>P-03</td>
+      <td>AI辅助内容运营工作流Demo</td>
+      <td>项目封面 / 选题库</td>
+      <td>选题库表格、主题分类、标题备选截图</td>
+      <td>这张图证明：我把零散灵感整理成可选择的选题池。</td>
+      <td></td>
+      <td>可放 Excel / Notion / 飞书文档截图</td>
+    </tr>
+    <tr>
+      <td>P-03</td>
+      <td>AI辅助内容运营工作流Demo</td>
+      <td>项目封面 / 评论区整理</td>
+      <td>公开评论区需求提炼表或手动整理截图</td>
+      <td>这张图证明：选题不是凭空想，而是从用户反馈里拆出来的。</td>
+      <td></td>
+      <td>评论头像、昵称、ID 需打码</td>
+    </tr>
+    <tr>
+      <td>P-03</td>
+      <td>拆解 / 爆款拆解</td>
+      <td>材料卡 01</td>
+      <td>公开案例截图</td>
+      <td>这张图证明：分析对象来自公开平台样本。</td>
+      <td></td>
+      <td>保留标题、封面、互动信息即可</td>
+    </tr>
+    <tr>
+      <td>P-03</td>
+      <td>拆解 / 用户需求</td>
+      <td>材料卡 02</td>
+      <td>评论区需求提炼表</td>
+      <td>这张图证明：我会从评论里找用户真实想看的内容。</td>
+      <td></td>
+      <td>敏感信息打码</td>
+    </tr>
+    <tr>
+      <td>P-03</td>
+      <td>拆解 / 选题策划</td>
+      <td>材料卡 03</td>
+      <td>选题策划表、标题方向表</td>
+      <td>这张图证明：我把观察结果转成可以发布的选题方向。</td>
+      <td></td>
+      <td>可展示分类、标题、发布角度</td>
+    </tr>
+    <tr>
+      <td>P-03</td>
+      <td>工作流</td>
+      <td>流程材料</td>
+      <td>从公开样本到人工优化的流程截图</td>
+      <td>这张图证明：AI 只是帮我提高整理效率，最后仍然需要人工判断。</td>
+      <td></td>
+      <td>可选，如已有工作流图可不重复放</td>
+    </tr>
+  </table>
+</body>
+</html>
